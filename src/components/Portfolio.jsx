@@ -656,7 +656,13 @@ const Portfolio = () => {
                     styles and react as a framework.
                   </p>
 
-                  <p>{/* todo */}</p>
+                  <p>
+                    I also focused on responsive behavior and reusable
+                    components so the platform stayed consistent across
+                    devices. Close cooperation with backend developers
+                    helped map GraphQL data into clear and maintainable
+                    UI sections.
+                  </p>
                 </div>
                 <div className='detailbox'>
                   <ul>
